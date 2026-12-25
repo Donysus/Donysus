@@ -48,27 +48,48 @@ Currently pursuing a **B.Tech in Mechanical Engineering (Automotive Specializati
 
 <table>
 <tr>
-<td width="33%">
+<td width="50%" valign="top">
 
-**Crypto Forecasting LSTM**  
-Engineered dynamic windows & predictive trading logic for simulated returns with MinMax scaling  
-
-</td>
-<td width="33%">
-
-**Stock Price Prediction**  
-Built deep learning models with MSE optimization and performance validation using TensorFlow/Keras  
+**[Neutral Momentum Research](https://github.com/Donysus/Neutral-Momentum-Research)**  
+Sector, beta and dollar neutral momentum book on 400 liquid S&P 500 names. Net Sharpe 0.46 on the 2020 to 2026 holdout, with a breakdown of where the signal loses money  
 
 </td>
-<td width="33%">
+<td width="50%" valign="top">
 
-**Customer Churn ML**  
-Designed predictive analytics & evaluated classifier performance using ROC-AUC and precision-recall metrics  
+**[SEC Financials API](https://github.com/Donysus/SEC-Financials-API)**  
+Turns raw SEC filings for all 503 S&P 500 companies into one checked table of annual financials, with every value traceable to its filing, served over a REST API  
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Volatility Forecasting](https://github.com/Donysus/Volatility-Forecasting)**  
+Replication code for my [SSRN working paper](https://ssrn.com/abstract=7110278) on how much market, macro and text data each add to S&P 500 volatility forecasts  
+
+</td>
+<td width="50%" valign="top">
+
+**[lsmkv](https://github.com/Donysus/lsmkv)**  
+Log-structured key-value store in pure Python: write-ahead log, bloom filters and compaction. Kept every acknowledged write across 20 SIGKILL crash tests  
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+**[Volatility Surface & Options Strategy](https://github.com/Donysus/Volatility-Surface-Options-Strategy)**  
+Builds implied volatility surfaces from option chains and backtests delta-hedged volatility strategies  
+
+</td>
+<td width="50%" valign="top">
+
+**[Portfolio Optimisation](https://github.com/Donysus/Advance_Portfolio_Optimisation)**  
+Combines Black–Litterman views with Hierarchical Risk Parity to build risk-balanced portfolios  
 
 </td>
 </tr>
 </table>
-
 
 ---
 
@@ -88,12 +109,12 @@ Designed predictive analytics & evaluated classifier performance using ROC-AUC a
 </p>
 
 <p align="center">
-  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Donysus&theme=radical" alt="Contribution Graph" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Donysus&theme=radical" alt="GitHub profile summary and contributions over the last year" />
 </p>
 <br>
 
 <br>
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Donysus&theme=tokyo-night&hide_border=true&area=true" alt="Contribution Graph" />
+  <img src="https://ghchart.rshah.org/Donysus" alt="GitHub contribution calendar for the last year" width="100%" />
 </p>
 <br>
